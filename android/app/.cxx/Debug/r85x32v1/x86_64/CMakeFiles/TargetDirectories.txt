@@ -1,0 +1,2 @@
+C:/Users/Yash/StudioProjects/attendence/android/app/.cxx/Debug/r85x32v1/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/Yash/StudioProjects/attendence/android/app/.cxx/Debug/r85x32v1/x86_64/CMakeFiles/rebuild_cache.dir
